@@ -1,0 +1,18 @@
+:root{--bg:#100a24;--card:#1b1238;--line:#392a68;--text:#f1ecff;--mute:#ab9fd0;--purple:#a855f7;--cyan:#22e4f5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 Figtree,sans-serif}
+h1,h2,h3{font-family:Unbounded,sans-serif;line-height:1.2}h1{font-size:clamp(2rem,7vw,3.5rem)}
+main{max-width:760px;margin:auto;padding:16px}nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+section,.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:16px}
+input,textarea,select{width:100%;padding:12px;margin:6px 0;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit}
+button{padding:11px 18px;margin:4px 0;border:0;border-radius:99px;font:600 1rem Figtree,sans-serif;cursor:pointer;background:linear-gradient(90deg,var(--purple),var(--cyan));color:#100a24;transition:transform .2s,box-shadow .2s}
+button:hover{transform:translateY(-2px);box-shadow:0 0 22px #a855f788}button.ghost{background:none;color:var(--text);border:1px solid var(--line)}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.cell{aspect-ratio:1;display:grid;place-items:center;border-radius:12px;border:1px solid var(--line);color:var(--mute);font-family:Unbounded}
+.done{background:linear-gradient(135deg,var(--purple),var(--cyan));color:#100a24;animation:pop .5s backwards;box-shadow:0 0 14px #22e4f566}
+.miss{border-color:#f472b6;color:#f472b6}.now{border:2px solid var(--cyan);color:var(--cyan);animation:pulse 1.6s infinite}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}.shots img{width:100%;height:100px;object-fit:cover;border-radius:10px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding:8px 0}
+.msg{color:var(--cyan)}footer{color:var(--mute);text-align:center;padding:20px}
+@keyframes pop{from{transform:scale(.3);opacity:0}}@keyframes pulse{50%{box-shadow:0 0 20px var(--cyan)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
